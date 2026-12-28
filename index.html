@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101114">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.frankfurter.dev; base-uri 'self'; form-action 'self'; object-src 'none'">
+<title>H2S Motoshop | International Parts & Jastip</title>
+<meta name="description" content="H2S Motoshop — jasa titip part motor dan barang pilihan dari Malaysia, Thailand, dan Vietnam ke Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--panel:#14171c;--panel2:#1b2027;--line:#2a3039;--text:#f5f6f7;--muted:#9ca5b1;--yellow:#f5c400;--yellow2:#ffdc4d;--green:#27c875;--red:#ff6262;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 80% 0%,rgba(245,196,0,.09),transparent 36%),linear-gradient(135deg,transparent 65%,rgba(255,255,255,.018) 65%,transparent 66%)}
+a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.topline{height:4px;background:linear-gradient(90deg,var(--yellow),#ff7a00,var(--yellow))}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;font-size:25px;font-weight:900;letter-spacing:1.5px;text-decoration:none}.brand span{color:var(--yellow)}.brand img{display:block;width:auto;height:34px;max-width:130px;object-fit:contain}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:13px;font-weight:700}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--yellow)}
+.hero{position:relative;overflow:hidden;padding:72px 0 64px;border-bottom:1px solid var(--line)}
+.hero:after{content:"H2S";position:absolute;right:-15px;top:-35px;font-family:'Barlow Condensed';font-size:clamp(180px,35vw,420px);font-weight:900;line-height:1;color:rgba(255,255,255,.025);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--yellow);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--yellow)}
+h1,h2,h3{font-family:'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;line-height:1.02;margin:0}
+h1{font-size:clamp(48px,7vw,84px);letter-spacing:.2px;margin:16px 0}.accent{color:var(--yellow)}
+.lead{max-width:580px;color:#b6bec8;font-size:16px;margin:0 0 25px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800;font-size:13px;letter-spacing:.4px;transition:.2s;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--yellow);color:#111}.btn-ghost{border-color:#424a55;color:#f3f4f6;background:#15191f}
+.hero-panel{background:linear-gradient(145deg,#20252c,#111419);border:1px solid #343b45;border-radius:22px;padding:25px;box-shadow:0 24px 70px #0008;transform:skewY(-2deg)}.hero-panel>*{transform:skewY(2deg)}.panel-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #343b45;padding-bottom:14px;margin-bottom:15px}.panel-top strong{font-family:'Barlow Condensed';font-size:20px;letter-spacing:1px}.live-dot{font-size:10px;color:#80e6ac;font-weight:800;letter-spacing:1px}.live-dot:before{content:"";display:inline-block;width:7px;height:7px;background:#36d483;border-radius:50%;margin-right:7px;box-shadow:0 0 10px #36d483}.route{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #2c323b;font-size:13px}.route:last-child{border:0}.route b{font-size:14px}.route small{color:var(--muted)}
+.section{padding:52px 0}.section-head{margin-bottom:22px}.section-head h2{font-size:clamp(30px,4vw,42px);margin:9px 0}.section-head p{color:var(--muted);margin:0;font-size:14px}
+.countries{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.country{background:linear-gradient(145deg,#191e25,#111419);border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative;overflow:hidden}.country:after{content:"";position:absolute;right:-20px;bottom:-36px;width:100px;height:100px;border:12px solid rgba(245,196,0,.08);border-radius:50%}.flag{font-size:26px}.country h3{font-size:23px;margin:8px 0 2px}.country p{font-size:12px;color:var(--muted);margin:0}
+.calculator{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px;align-items:start}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.card h3{font-size:25px;margin-bottom:17px}.field{margin-bottom:14px}.field label{display:block;font-size:12px;font-weight:800;color:#d9dee5;margin-bottom:7px}.field input,.field select{width:100%;background:#0e1115;border:1px solid #343c47;color:#fff;border-radius:10px;padding:13px 14px;font:inherit;font-size:14px;outline:none}.field input:focus,.field select:focus{border-color:var(--yellow);box-shadow:0 0 0 3px #f5c40020}.help{color:var(--muted);font-size:11px;display:block;margin-top:6px}
+.ratebox{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#20251c;border:1px solid #4b481f;border-radius:10px;padding:12px;margin:5px 0 17px;font-size:12px}.ratebox b{color:var(--yellow2);font-size:14px}.rate-status{display:block;color:#aab3bd;font-size:10px;margin-top:3px}
+#kotakVolume{display:none;background:#211e12;border:1px solid #574c1d;border-radius:10px;padding:13px;margin-bottom:14px}
+.result{background:#f4f5f6;color:#15181d;border-radius:14px;padding:19px}.result h3{font-size:24px;margin-bottom:10px}.baris{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #dfe2e6;font-size:12px}.baris span:last-child{text-align:right;font-weight:800}.total{margin-top:8px;border-top:2px solid #222;padding-top:6px}.grand{font-size:16px;font-weight:900}.pay{background:#fff3bf;border:1px solid #f0d66b;border-radius:11px;padding:13px;text-align:center;margin-top:14px;color:#493900}.pay strong{display:block;font-size:26px}.pay small{font-size:11px}.balance{margin-top:8px;padding-top:8px;border-top:1px dashed #c8ad4d}.warning{font-size:10px;color:#8c3d22;text-align:center;margin-top:12px;font-weight:800}
+.note{background:#171b21;border:1px solid var(--line);border-left:3px solid var(--yellow);padding:16px;border-radius:10px;color:#b9c1ca;font-size:12px;margin-top:16px}.note b{color:#fff}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.info-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.info-card h3{font-size:25px;margin-bottom:12px}.info-card ul{list-style:none;padding:0;margin:0}.info-card li{padding:8px 0;border-bottom:1px solid #282e36;color:#c1c8d0;font-size:13px}.info-card li:last-child{border:0}.ok{color:#8be0aa}.no{color:#ff7777}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.step{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px}.step b{display:block;color:var(--yellow);font-family:'Barlow Condensed';font-size:26px}.step p{font-size:12px;color:#c3cad3;margin:6px 0 0}
+.faq{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.faq article{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px}.faq h3{font-size:20px;margin-bottom:8px}.faq p{font-size:12px;color:#b9c1ca;margin:0}
+.social{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.social a{display:inline-flex;align-items:center;gap:9px;border:1px solid #3a424d;background:#171b21;padding:11px 15px;border-radius:10px;text-decoration:none;font-size:12px;font-weight:800}.social a:hover{border-color:var(--yellow);color:var(--yellow)}
+footer{border-top:1px solid var(--line);padding:25px 0 35px;color:#8d96a2;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.hero-grid,.calculator{grid-template-columns:1fr}.hero{padding:50px 0}.hero-panel{max-width:500px}.navlinks{gap:12px;font-size:11px}.steps{grid-template-columns:repeat(2,1fr)}.faq{grid-template-columns:1fr}.countries{gap:8px}.country{padding:14px 10px}.country h3{font-size:19px}.country p{font-size:10px}.country .flag{font-size:22px}.section{padding:38px 0}}
+@media(max-width:430px){.wrap{width:calc(100% - 26px)}nav{align-items:flex-start}.brand{font-size:22px}.navlinks{gap:9px;flex-wrap:wrap;justify-content:flex-end}.hero-panel{padding:18px}.card{padding:16px}.info-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* H2S motion identity */
+.brand{gap:8px}
+.brand img{height:37px;width:auto;max-width:145px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(245,196,0,.22))}
+.brand-fallback{font-size:0}
+.hero-side{min-width:0;animation:side-rise .9s cubic-bezier(.2,.8,.2,1) both}
+.logo-stage{position:relative;display:grid;place-items:center;min-height:230px;padding:12px 0 18px;isolation:isolate}
+.hero-logo{position:relative;z-index:1;display:block;width:100%;max-width:570px;height:auto;object-fit:contain;filter:drop-shadow(0 14px 26px rgba(0,0,0,.6)) drop-shadow(0 0 18px rgba(245,196,0,.15));animation:logo-enter 1.15s cubic-bezier(.16,1,.3,1) both,logo-float 5s ease-in-out 1.2s infinite}
+.logo-orbit{position:absolute;width:76%;height:55%;border:1px solid rgba(245,196,0,.22);border-radius:50%;transform:rotate(-13deg);box-shadow:0 0 35px rgba(245,196,0,.09),inset 0 0 25px rgba(245,196,0,.06);animation:orbit-pulse 4s ease-in-out infinite}
+.hero-panel{transform:none;animation:panel-enter 1s .2s both}
+.hero-panel>*{transform:none}
+.eyebrow{animation:fade-up .7s .12s both}
+h1{animation:fade-up .85s .22s both}
+.lead{animation:fade-up .85s .34s both}
+.actions{animation:fade-up .85s .46s both}
+.country{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.country:hover{transform:translateY(-5px);border-color:rgba(245,196,0,.65);box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.btn-primary{position:relative;overflow:hidden}
+.btn-primary:after{content:"";position:absolute;top:-60%;left:-45%;width:28%;height:220%;background:rgba(255,255,255,.32);transform:rotate(25deg);animation:button-shine 4s ease-in-out 1.5s infinite}
+.section-head .eyebrow{animation:fade-up .7s both}
+@keyframes logo-enter{0%{opacity:0;transform:translateY(24px) scale(.88);filter:blur(8px)}70%{opacity:1;filter:blur(0)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes logo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes orbit-pulse{0%,100%{opacity:.45;transform:rotate(-13deg) scale(.96)}50%{opacity:1;transform:rotate(-8deg) scale(1.04)}}
+@keyframes side-rise{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+@keyframes panel-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes button-shine{0%,65%{left:-45%}85%,100%{left:130%}}
+@media(max-width:760px){.logo-stage{min-height:0;padding:0 0 12px}.hero-logo{max-width:480px}.logo-orbit{width:75%;height:50%}}
+@media(prefers-reduced-motion:reduce){.hero-logo,.logo-orbit,.hero-side,.hero-panel,.eyebrow,h1,.lead,.actions,.btn-primary:after{animation:none!important}.country{transition:none!important}}
+
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<div class="wrap">
+<nav>
+<a class="brand" href="#" aria-label="H2S Motoshop"><img src="logo-h2s.webp" alt="Logo resmi H2S Motoshop"><span class="brand-fallback">H2S MOTOSHOP</span></a>
+<div class="navlinks"><a href="#kalkulator">KALKULATOR</a><a href="#layanan">LAYANAN</a><a href="#order">CARA ORDER</a></div>
+</nav>
+</div>
+<header class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow">International parts • Jastip service</div>
+<h1>PART MOTOR.<br><span class="accent">CROSS BORDER.</span><br>ONE STOP JASTIP.</h1>
+<p class="lead">Jasa titip part motor dan barang pilihan dari Malaysia, Thailand, dan Vietnam. Kami bantu proses pengiriman hingga ke seluruh Indonesia.</p>
+<div class="actions">
+<a class="btn btn-primary" href="https://wa.me/6287889243787?text=Halo%20H2S%20Motoshop%2C%20saya%20mau%20jastip" target="_blank" rel="noopener noreferrer">↗ ORDER VIA WHATSAPP</a>
+<a class="btn btn-ghost" href="#kalkulator">HITUNG ESTIMASI ↓</a>
+</div>
+</div>
+<div class="hero-side">
+<div class="logo-stage"><div class="logo-orbit"></div><img class="hero-logo" src="logo-h2s.webp" alt="H2S Motoshop — Jastip Part Motor Malaysia, Vietnam, Thailand"></div>
+<div class="hero-panel">
+<div class="panel-top"><strong>H2S LOGISTICS ROUTE</strong><span class="live-dot">RATE CHECK</span></div>
+<div class="route"><div><b>🇲🇾 MALAYSIA</b><br><small>Transit melalui Port Batam</small></div><b>→ BATAM</b></div>
+<div class="route"><div><b>🇻🇳 VIETNAM</b><br><small>Transit melalui Port Batam</small></div><b>→ BATAM</b></div>
+<div class="route"><div><b>🇹🇭 THAILAND</b><br><small>Via Jakarta – Bengkel Jogja</small></div><b>→ JOGJA</b></div>
+</div>
+</div>
+</div>
+</header>
+
+<main>
+<section class="section wrap">
+<div class="section-head"><div class="eyebrow">Our shipping lanes</div><h2>Three countries. <span class="accent">One destination.</span></h2><p>Pilih negara asal barang untuk melihat jalur pengiriman.</p></div>
+<div class="countries">
+<div class="country"><div class="flag">🇲🇾</div><h3>MALAYSIA</h3><p>Via Port Batam</p></div>
+<div class="country"><div class="flag">🇻🇳</div><h3>VIETNAM</h3><p>Via Port Batam</p></div>
+<div class="country"><div class="flag">🇹🇭</div><h3>THAILAND</h3><p>Via Jakarta – Bengkel Jogja</p></div>
+</div>
+</section>
+
+<section class="section wrap" id="kalkulator">
+<div class="section-head"><div class="eyebrow">Estimate your cost</div><h2>JASTIP <span class="accent">CALCULATOR</span></h2><p>Simulasi biaya berdasarkan kurs referensi internasional dan tarif layanan H2S.</p></div>
+<div class="calculator">
+<div class="card">
+<h3>INPUT BARANG</h3>
+<div class="field"><label for="negara">NEGARA ASAL</label><select id="negara"><option value="MYR">Malaysia — MYR</option><option value="THB">Thailand — THB</option><option value="VND">Vietnam — VND</option></select></div>
+<div class="ratebox"><div><b id="kursLabel">Memuat kurs…</b><span class="rate-status" id="infoKurs">Menghubungkan ke penyedia kurs</span></div><span>GLOBAL FX</span></div>
+<div class="field"><label for="harga">HARGA BARANG (MATA UANG ASAL)</label><input type="number" id="harga" min="0" step="any" inputmode="decimal" placeholder="Contoh: 250"></div>
+<div id="kotakVolume"><div class="field"><label for="volume">PANJANG TERBESAR BARANG (CM)</label><input type="number" id="volume" min="0" step="any" inputmode="decimal" placeholder="Contoh: 60"><small class="help">Khusus Malaysia. Di atas 50 cm dikenakan charge volume Rp500.000.</small></div></div>
+<div class="field"><label for="berat">BERAT BARANG (KG)</label><input type="number" id="berat" min="0" step="any" inputmode="decimal" placeholder="Contoh: 5"></div>
+<div class="field"><label id="labelTarif" for="tarifLanjutan">ONGKIR JNE BATAM – TUJUAN (RP/KG)</label><input type="number" id="tarifLanjutan" min="0" step="any" inputmode="decimal" value="25000"><small class="help" id="infoOngkir">Isi tarif JNE sesuai kota tujuan.</small></div>
+</div>
+<div class="card">
+<h3>ESTIMASI BIAYA</h3>
+<div class="result" id="rincian" aria-live="polite"><p>Masukkan harga barang dan berat untuk melihat estimasi.</p></div>
+<div class="note"><b>Catatan kurs:</b> Kurs menggunakan referensi global dari Frankfurter API. Data diperbarui mengikuti publikasi penyedia data (bukan tick Forex per detik). Kalkulator menambahkan buffer 3% pada kurs referensi. Nilai akhir dapat berubah mengikuti kurs pembayaran dan konfirmasi admin.</div>
+<div class="note"><b>Tarif layanan H2S:</b><br>
+🇲🇾 Malaysia: Rp100.000/kg via Port Batam. Fee 20% untuk harga barang sampai Rp2 juta; 10% di atas Rp2 juta. Volume lebih dari 50 cm: Rp500.000.<br><br>
+🇻🇳 Vietnam: Rp350.000/kg via Port Batam. Fee 20% untuk harga barang sampai Rp2 juta; 10% di atas Rp2 juta.<br><br>
+🇹🇭 Thailand: Rp230.000/kg via Jakarta + Rp25.000/kg Jakarta–Bengkel Jogja. Fee 24% untuk harga barang sampai Rp2 juta; 14% di atas Rp2 juta.<br><br>
+Ongkir JNE ke alamat tujuan diisi sendiri berdasarkan estimasi ekspedisi.
+</div>
+</div>
+</div>
+</section>
+
+<section class="section wrap" id="layanan">
+<div class="section-head"><div class="eyebrow">What we can source</div><h2>BUILT FOR <span class="accent">YOUR NEEDS.</span></h2></div>
+<div class="info-grid">
+<div class="info-card"><h3>ITEMS WE ACCEPT</h3><ul><li><span class="ok">✓</span> Part motor original & racing</li><li><span class="ok">✓</span> Velg, shock, knalpot, ECU, pengereman</li><li><span class="ok">✓</span> Helm, jaket, aksesori riding</li><li><span class="ok">✓</span> Sepatu, tas, jam, elektronik, hobi</li><li><span class="ok">✓</span> Snack & barang umum lainnya</li></ul></div>
+<div class="info-card"><h3>RESTRICTIONS</h3><ul><li><span class="no">✕</span> Obat-obatan</li><li><span class="no">✕</span> Skincare</li></ul><p style="font-size:12px;color:#9ca5b1;margin-top:14px">Untuk barang khusus atau berukuran besar, konsultasikan terlebih dahulu kepada admin H2S.</p></div>
+</div>
+</section>
+
+<section class="section wrap" id="order">
+<div class="section-head"><div class="eyebrow">Simple ordering process</div><h2>HOW TO <span class="accent">ORDER.</span></h2><p>Proses pemesanan jastip H2S Motoshop.</p></div>
+<div class="steps">
+<div class="step"><b>01</b><p>Kirim foto atau link barang ke WhatsApp.</p></div>
+<div class="step"><b>02</b><p>Admin menghitung estimasi total biaya.</p></div>
+<div class="step"><b>03</b><p>Bayar DP 70% dari total keseluruhan.</p></div>
+<div class="step"><b>04</b><p>Setelah barang sampai Indonesia, lunasi sisa 30%.</p></div>
+<div class="step"><b>05</b><p>Barang dikirim ke alamat tujuan.</p></div>
+</div>
+</section>
+
+<section class="section wrap">
+<div class="section-head"><div class="eyebrow">Need to know</div><h2>FREQUENTLY ASKED <span class="accent">QUESTIONS.</span></h2></div>
+<div class="faq">
+<article><h3>Barang kosong?</h3><p>Jika barang tidak tersedia, uang dikembalikan 100%.</p></article>
+<article><h3>Barang Malaysia besar?</h3><p>Barang dengan panjang lebih dari 50 cm dikenakan charge volume Rp500.000.</p></article>
+<article><h3>Bisa titip barang lain?</h3><p>Bisa, selain obat-obatan dan skincare.</p></article>
+</div>
+<div class="actions" style="margin-top:22px"><a class="btn btn-primary" href="https://wa.me/6287889243787" target="_blank" rel="noopener noreferrer">↗ CHAT WHATSAPP SEKARANG</a></div>
+</section>
+</main>
+
+<footer><div class="wrap footer-row"><div><b style="color:#fff">H2S <span style="color:#f5c400">MOTOSHOP</span></b><br>Batam, Indonesia · Jastip part motor & barang luar negeri</div><div><b style="color:#fff">FOLLOW OUR JOURNEY</b><div class="social">
+<a href="https://www.instagram.com/daniar.2102/" target="_blank" rel="noopener noreferrer" aria-label="Instagram H2S Motoshop">◎ Instagram</a>
+<a href="https://vm.tiktok.com/ZS9mrheW34sKb-gJWBZ/" target="_blank" rel="noopener noreferrer" aria-label="TikTok H2S Motoshop">♪ TikTok</a>
+</div></div></div></footer>
+
+<script>
+'use strict';
+const BUFFER_KURS = 1.03;
+const kursAsli = {MYR:3700, THB:470, VND:0.63};
+const ongkirKg = {MYR:100000, THB:230000, VND:350000};
+const namaNegara = {MYR:'Malaysia', THB:'Thailand', VND:'Vietnam'};
+let tanggalKurs = '';
+let statusKurs = 'fallback';
+
+const $ = (id) => document.getElementById(id);
+const number = (id) => {
+  const value = Number($(id).value);
+  return Number.isFinite(value) && value > 0 ? value : 0;
+};
+const rp = (n) => 'Rp' + Math.round(n).toLocaleString('id-ID');
+const safeText = (value) => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const baris = (label, value, extra='') => `<div class="baris ${extra}"><span>${safeText(label)}</span><span>${rp(value)}</span></div>`;
+
+async function ambilKurs(){
+  $('infoKurs').textContent = 'Mengambil kurs referensi terbaru…';
+  try {
+    const response = await fetch('https://api.frankfurter.dev/v2/rates?base=IDR&quotes=MYR,THB,VND', {cache:'no-store'});
+    if (!response.ok) throw new Error('Kurs API tidak tersedia');
+    const rows = await response.json();
+    const map = {};
+    for (const row of rows) {
+      if (row && row.base === 'IDR' && ['MYR','THB','VND'].includes(row.quote) && Number(row.rate) > 0) map[row.quote] = Number(row.rate);
+    }
+    for (const code of ['MYR','THB','VND']) {
+      if (!map[code]) throw new Error('Data kurs '+code+' tidak tersedia');
+      kursAsli[code] = 1 / map[code];
+    }
+    tanggalKurs = rows[0]?.date || '';
+    statusKurs = 'live';
+    $('infoKurs').textContent = 'Referensi global · tanggal data ' + (tanggalKurs || 'terbaru') + ' · buffer 3%';
+  } catch (error) {
+    statusKurs = 'fallback';
+    $('infoKurs').textContent = 'Koneksi kurs gagal. Menggunakan kurs cadangan indikatif; konfirmasi admin diperlukan.';
+  }
+  hitung();
+}
+
+function hitung(){
+  const kode = $('negara').value;
+  const asal = kode === 'THB' ? 'Bengkel Jogja' : 'Batam';
+  $('kotakVolume').style.display = kode === 'MYR' ? 'block' : 'none';
+  $('labelTarif').textContent = 'ONGKIR JNE ' + asal.toUpperCase() + ' – TUJUAN (RP/KG)';
+  $('infoOngkir').textContent = 'Isi tarif JNE dari ' + asal + ' ke kota tujuanmu.';
+  const kurs = kursAsli[kode] * BUFFER_KURS;
+  $('kursLabel').textContent = '1 ' + kode + ' ≈ ' + rp(kurs);
+  const harga = number('harga'), volume = number('volume'), berat = number('berat'), tarif = number('tarifLanjutan');
+  const hargaBarang = harga * kurs;
+  const charge = kode === 'MYR' && volume > 50 ? 500000 : 0;
+  const ongkirUtama = berat * ongkirKg[kode];
+  const ongkirJakarta = kode === 'THB' ? berat * 25000 : 0;
+  const ongkirJne = berat * tarif;
+  let rincian = baris('Harga barang (' + kode + ')', hargaBarang);
+  rincian += baris('Ongkir ' + namaNegara[kode] + ' – ' + (kode === 'THB' ? 'Jakarta' : 'Port Batam'), ongkirUtama);
+  if (kode === 'THB') rincian += baris('Ongkir Jakarta – Bengkel Jogja', ongkirJakarta);
+  rincian += baris('Ongkir JNE ' + asal + ' – Tujuan', ongkirJne);
+  if (charge) rincian += baris('Charge volume Malaysia (' + volume + ' cm)', charge);
+  const total = hargaBarang + ongkirUtama + ongkirJakarta + ongkirJne + charge;
+  const persen = hargaBarang > 0 ? (kode === 'THB' ? (hargaBarang > 2000000 ? .14 : .24) : (hargaBarang > 2000000 ? .10 : .20)) : 0;
+  const fee = total * persen, akhir = total + fee, dp = akhir * .7, sisa = akhir - dp;
+  const stateNote = statusKurs === 'live' ? 'Kurs referensi: ' + (tanggalKurs || 'terbaru') : 'Kurs cadangan — cek ulang ke admin';
+  $('rincian').innerHTML = '<h3>RINCIAN ESTIMASI</h3>' + rincian +
+    '<div class="total">' + baris('Subtotal biaya', total) + '</div>' +
+    baris('Fee jastip H2S (' + (persen * 100) + '%)', fee) +
+    baris('TOTAL KESELURUHAN', akhir, 'grand') +
+    '<div class="pay">DP 70%<strong>' + rp(dp) + '</strong><small>Dari total keseluruhan</small><div class="balance">Sisa pelunasan 30%<strong>' + rp(sisa) + '</strong></div></div>' +
+    '<div class="warning">ESTIMASI SAJA · ' + safeText(stateNote.toUpperCase()) + '<br>HARGA FINAL DIKONFIRMASI ADMIN H2S</div>';
+}
+['negara','harga','volume','berat','tarifLanjutan'].forEach(id => {
+  $(id).addEventListener(id === 'negara' ? 'change' : 'input', hitung);
+});
+ambilKurs();
+</script>
+</body>
+</html>
